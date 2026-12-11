@@ -1,11 +1,12 @@
 {
     "schema_version": 2,
-    "package_version": "v0.9.0",
+    "package_version": "v0.10.0",
     "layers": [
         "general",
         "framework/lsr",
         "package/inertia-vue",
-        "package/mutation-testing"
+        "package/mutation-testing",
+        "package/design-system"
     ],
     "exclude": [],
     "files": {
@@ -15,16 +16,16 @@
         },
         "docs/project_guidelines/architecture.md": {
             "block": "architecture",
-            "sha256": "58c64809ff0de396f037090bc3707af1f005c15e9b44ff8ecacc6373bbbfbcbe",
+            "sha256": "57aab4af1c33c01bb337db4d5afdcc3bd7f0deb019e7ceae50d6deadbef1fc0c",
             "sources": {
-                "framework/lsr/architecture.md": "9ef1060ed16dcbf60fcac3c581568b173a3aefa6f39b57b56e5f3bf863558f2f"
+                "framework/lsr/architecture.md": "2add481be6796915f6f00b65b6a1923d0ce147251567d51118ca351d52ab79a9"
             }
         },
         "docs/project_guidelines/code-review.md": {
             "block": "code-review",
-            "sha256": "ab2d7fc84ab2884dbc9106ca297b7cc2c7138042bd64d5013a1ffda3092f7395",
+            "sha256": "31d996e40541563bc927f70fc57af1f154b7e45f9759a68671fd7ddbee39f358",
             "sources": {
-                "general/code-review.md": "45ef58cb71107ea80c6e9781c3f42b74044c997aa9a839f299de0aca3d5ac1df"
+                "general/code-review.md": "cac09491a3bae71300f09b79d3ddc3ceed7e0cf13d108f3ffa732b4b1ea9b01d"
             }
         },
         "docs/project_guidelines/dependencies.md": {
@@ -36,9 +37,9 @@
         },
         "docs/project_guidelines/deployment.md": {
             "block": "deployment",
-            "sha256": "0a831dcf5fefeb7c335247ea3d272b70f5bee391f7f388d83d0314e9ca4bfdba",
+            "sha256": "cc68394a5bbbba4665a906f41cc2465bda40404367858f44c2661664982c69c4",
             "sources": {
-                "general/deployment.md": "a3854c3907b94602ea4891198084f21903f2bd7ff7b62152bde36d5527db108a",
+                "general/deployment.md": "50a56bb9cdc3446ae96cbe9a18ba28c5ecfc0ce5e6b352c0ec96f6cf42eb4a40",
                 "framework/lsr/deployment.md": "f375ca1f8c2a1c0f6bf58851703d6f3787113411792275369408d6a0e10318c9"
             }
         },
@@ -58,15 +59,16 @@
         },
         "docs/project_guidelines/frontend.md": {
             "block": "frontend",
-            "sha256": "ea451ed8b0623fbe6f42e4f5fe66badf81208a1001c1f32f7f8cf6e0623d5fc0",
+            "sha256": "dcb768f56ec822e4988429692ecae3ea5588d3c99927691edd34a79c4710506d",
             "sources": {
-                "framework/lsr/frontend.md": "785a48a0ab5e9c515ee2d47cac139771da9d1e6995e485f2c45e5a28cceed8b6",
-                "package/inertia-vue/frontend.md": "1c2bb386b654ef7d0e36314ae91f9774830b5c8f0255f70c5bb0d61e10129b54"
+                "framework/lsr/frontend.md": "cf8f4e8c5d26da045da2307ff03beb2c30a6b3fb3d8530e9b2f5fbfd663f13b8",
+                "package/inertia-vue/frontend.md": "1cd5239317fb7137cb45814e24aec6cee4591e72fc65870edd7aaa983672b749",
+                "package/design-system/frontend.md": "f84298c8d09cd559aaa7d858301cbfd94e7ae00861503e89a725e9022a7c5d4d"
             }
         },
         "docs/project_guidelines/index.md": {
             "block": "index",
-            "sha256": "8f21bae20d990827c7fcc95f9f8a2627f1ee5a92a8322b5e5bfa0f6b9ab80f59"
+            "sha256": "b7bb3d037322e0460f489b61bd5074e49a540746877e3d9a1164fbbc022ce905"
         },
         "docs/project_guidelines/public-website.md": {
             "block": "public-website",
@@ -77,33 +79,35 @@
         },
         "docs/project_guidelines/security-and-data.md": {
             "block": "security-and-data",
-            "sha256": "1fe6d50217e9de743a4132f9c1b8810265d1c998eb244c7b59e383227603d9d8",
+            "sha256": "8035556accb24940ce5401618b904330af54671557dc508fe834eaf3d1c0eb0a",
             "sources": {
-                "general/security-and-data.md": "47e7dfb6021cdebf97ecc04990c5a65680046493734fe83e51e836518764e083"
+                "general/security-and-data.md": "46a78e56d903c79b0e79f1a72bde553a1fea75b00002b106b6555a86c53eeb1a"
             }
         },
         "docs/project_guidelines/testing.md": {
             "block": "testing",
-            "sha256": "be69e6e36f46ce2c964345ddf9039d2e1fb9fe47f7bdcc3794800c9374896fdb",
+            "sha256": "8999580e2b406c488207f5a766caecfa2902f756456202ada69279055c353dd5",
             "sources": {
-                "general/testing.md": "816fff945efef9a04a9caf1373e532bcb015c1b7496632dba2d6fc7216e411d6",
+                "general/testing.md": "b61a85fa8d46f50f84f845272a58ae1b24d913d134821b4a9eca9133acafc078",
                 "framework/lsr/testing.md": "39e7c61f531cbcbe6685e408b54e4b24ab0a90bf8769d97a031480ce9fa84504",
-                "package/mutation-testing/testing.md": "2fd4a00c1b15fa664ac1990aa7f3b3d0cbe66029b0d974aee3c5b25990343a2e"
+                "package/mutation-testing/testing.md": "2fd4a00c1b15fa664ac1990aa7f3b3d0cbe66029b0d974aee3c5b25990343a2e",
+                "package/design-system/testing.md": "5ad0edf95408b83b6edc450098d2166b5f3a4e79fd4308bfd7aad264419aec7d"
             }
         },
         "docs/project_guidelines/tools.md": {
             "block": "tools",
-            "sha256": "445459cdd2dbfb8c99efb9d342e6a21c37330d3a9219564d362346bd9581e93f",
+            "sha256": "29bd43012e80429920fc24ca21d0065b81af865b958edffee9a97c7034c187eb",
             "sources": {
-                "framework/lsr/tools.md": "8c513f38fc8e4dcddad51477343c25ec1ec11f4cc22302b84a648ba44ee122f6",
-                "package/mutation-testing/tools.md": "edca9fbe3c3b1b910f01124c354b664f848dfdc15ff7718807456460855fbe5a"
+                "framework/lsr/tools.md": "2cde4fe00cdd373db5587a0cff488ddf3c2398d499a1d95d409e2d4c56534fe5",
+                "package/mutation-testing/tools.md": "edca9fbe3c3b1b910f01124c354b664f848dfdc15ff7718807456460855fbe5a",
+                "package/design-system/tools.md": "b4464fddddb5454c14b15759c669c8316e9c25f938bfcce2ca0a6e445569bc83"
             }
         },
         "docs/project_guidelines/workflow.md": {
             "block": "workflow",
-            "sha256": "9ae21e4959666b9bc13d653ac1668d9f4833e131b34e501789c510ac9f5c3c30",
+            "sha256": "3630e509c3048d6b0874a0cf7d339edded697850907316fcb94363cebf26c9e6",
             "sources": {
-                "general/workflow.md": "c15581d8178f94efec3749f12f97f13cc966c29ed2c4177d1de6b57999f73188"
+                "general/workflow.md": "912aeb682c11e14232ad2d82fd5a51c85dabbce6fdcd65825a636f54ac3a2415"
             }
         }
     }

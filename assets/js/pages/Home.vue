@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { AppButton } from '@/design-system';
 import { Head } from '@inertiajs/vue3';
+
+import { AppButton } from '@/design-system';
 
 // The server also sends the layout props (errors, notices, flashMessages); they are not rendered here.
 defineOptions({ inheritAttrs: false });
@@ -12,9 +13,11 @@ defineProps<{
 
 <template>
     <Head title="Home" />
-    <main class="mx-auto flex min-h-dvh max-w-2xl flex-col items-start justify-center gap-4 p-8">
-        <h1 class="text-3xl font-semibold tracking-tight">{{ appName || 'LSR app' }}</h1>
-        <p class="text-muted-foreground">Latte, LSR, RoadRunner and Inertia (Vue 3) are running. Edit assets/js/pages/Home.vue to get started.</p>
-        <AppButton as="a" href="https://inertiajs.com" target="_blank" rel="noreferrer">Inertia docs</AppButton>
+    <main class="app-center" data-width="narrow">
+        <div class="app-stack" data-align="start">
+            <h1>{{ appName || 'LSR app' }}</h1>
+            <p>Latte, LSR, RoadRunner, Inertia (Vue 3) and the eSoul design system are running. Edit assets/js/pages/Home.vue to get started.</p>
+            <AppButton href="https://inertiajs.com" target="_blank" rel="noreferrer">Inertia docs</AppButton>
+        </div>
     </main>
 </template>

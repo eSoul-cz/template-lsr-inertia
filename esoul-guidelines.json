@@ -3,6 +3,7 @@
         "general",
         "framework/lsr",
         "package/inertia-vue",
-        "package/mutation-testing"
+        "package/mutation-testing",
+        "package/design-system"
     ]
 }
